@@ -1,0 +1,17 @@
+{
+  "name": "google-timeline-visualizer",
+  "version": "1.0.0",
+  "description": "An app to visualize Google Timeline history on a world map.",
+  "main": "script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  },
+  "devDependencies": {
+    "@types/jest": "^27.0.0",
+    "jest": "^27.0.0",
+    "jest-environment-jsdom": "^27.0.0"
+  }
+}
